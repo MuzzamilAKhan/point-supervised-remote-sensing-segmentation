@@ -1,0 +1,460 @@
+{
+  "dataset": "real",
+  "settings": {
+    "dataset": "real",
+    "data_dir": "data/Road_seg_dataset",
+    "download": false,
+    "output": "results_real",
+    "size": 128,
+    "epochs": 20,
+    "batch_size": 8,
+    "lr": 0.002,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "synthetic_count": 64,
+    "threads": 4,
+    "test_only": false
+  },
+  "runs": [
+    {
+      "config": "uniform_32",
+      "seed": 11,
+      "budget": 32,
+      "strategy": "uniform",
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.053282374100719426,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "uniform_32",
+      "seed": 22,
+      "budget": 32,
+      "strategy": "uniform",
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.048111510791366906,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "uniform_32",
+      "seed": 33,
+      "budget": 32,
+      "strategy": "uniform",
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.05260791366906475,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "uniform_256",
+      "seed": 11,
+      "budget": 256,
+      "strategy": "uniform",
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.05227068345323741,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "uniform_256",
+      "seed": 22,
+      "budget": 256,
+      "strategy": "uniform",
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.052692221223021585,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "uniform_256",
+      "seed": 33,
+      "budget": 256,
+      "strategy": "uniform",
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.051933453237410075,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "balanced_32",
+      "seed": 11,
+      "budget": 32,
+      "strategy": "balanced",
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.4997751798561151,
+      "best_epoch": 18,
+      "val_miou": 0.40982438001921356,
+      "miou": 0.39407785602487133,
+      "road_iou": 0.07783513362881181,
+      "road_f1": 0.14442864441941064,
+      "accuracy": 0.7172342936197916,
+      "confusion": [
+        [
+          340804,
+          133158
+        ],
+        [
+          5827,
+          11731
+        ]
+      ]
+    },
+    {
+      "config": "balanced_32",
+      "seed": 22,
+      "budget": 32,
+      "strategy": "balanced",
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.4997751798561151,
+      "best_epoch": 16,
+      "val_miou": 0.41612018290950703,
+      "miou": 0.39654545076695563,
+      "road_iou": 0.08273445505933688,
+      "road_f1": 0.15282501572336646,
+      "accuracy": 0.717730712890625,
+      "confusion": [
+        [
+          340265,
+          133697
+        ],
+        [
+          5044,
+          12514
+        ]
+      ]
+    },
+    {
+      "config": "balanced_32",
+      "seed": 33,
+      "budget": 32,
+      "strategy": "balanced",
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.4997751798561151,
+      "best_epoch": 14,
+      "val_miou": 0.4443674439914919,
+      "miou": 0.4337582374928932,
+      "road_iou": 0.09644966520244147,
+      "road_f1": 0.17593085804743006,
+      "accuracy": 0.7765279134114583,
+      "confusion": [
+        [
+          369954,
+          104008
+        ],
+        [
+          5833,
+          11725
+        ]
+      ]
+    },
+    {
+      "config": "balanced_256",
+      "seed": 11,
+      "budget": 256,
+      "strategy": "balanced",
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.4925247302158273,
+      "best_epoch": 18,
+      "val_miou": 0.47246761076818716,
+      "miou": 0.4644034272719869,
+      "road_iou": 0.12134469480346181,
+      "road_f1": 0.2164271082135541,
+      "accuracy": 0.8124491373697916,
+      "confusion": [
+        [
+          386604,
+          87358
+        ],
+        [
+          4827,
+          12731
+        ]
+      ]
+    },
+    {
+      "config": "balanced_256",
+      "seed": 22,
+      "budget": 256,
+      "strategy": "balanced",
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.4925247302158273,
+      "best_epoch": 12,
+      "val_miou": 0.4680459269637283,
+      "miou": 0.46300851250208547,
+      "road_iou": 0.11656690872873898,
+      "road_f1": 0.20879520576416793,
+      "accuracy": 0.81412353515625,
+      "confusion": [
+        [
+          388103,
+          85859
+        ],
+        [
+          5503,
+          12055
+        ]
+      ]
+    },
+    {
+      "config": "balanced_256",
+      "seed": 33,
+      "budget": 256,
+      "strategy": "balanced",
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.4925247302158273,
+      "best_epoch": 20,
+      "val_miou": 0.4807127757446652,
+      "miou": 0.48346944948918225,
+      "road_iou": 0.13482166872881812,
+      "road_f1": 0.23760855550077742,
+      "accuracy": 0.8363972981770833,
+      "confusion": [
+        [
+          398575,
+          75387
+        ],
+        [
+          5027,
+          12531
+        ]
+      ]
+    },
+    {
+      "config": "dense_ce",
+      "seed": 11,
+      "budget": 16384,
+      "strategy": "dense",
+      "labeled_fraction": 1.0,
+      "road_fraction_labeled": 0.05313395767760792,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "dense_ce",
+      "seed": 22,
+      "budget": 16384,
+      "strategy": "dense",
+      "labeled_fraction": 1.0,
+      "road_fraction_labeled": 0.05313395767760792,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    },
+    {
+      "config": "dense_ce",
+      "seed": 33,
+      "budget": 16384,
+      "strategy": "dense",
+      "labeled_fraction": 1.0,
+      "road_fraction_labeled": 0.05313395767760792,
+      "best_epoch": 1,
+      "val_miou": 0.4725128173828125,
+      "miou": 0.4821390787760417,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520833,
+      "confusion": [
+        [
+          473962,
+          0
+        ],
+        [
+          17558,
+          0
+        ]
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "config": "uniform_32",
+      "miou": 0.4821390787760416,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520832,
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.05133393285371703,
+      "miou_sd": 6.798699777552591e-17,
+      "road_iou_sd": 0.0,
+      "road_f1_sd": 0.0,
+      "accuracy_sd": 1.3597399555105182e-16,
+      "labeled_fraction_sd": 0.0,
+      "road_fraction_labeled_sd": 0.002811001099147341
+    },
+    {
+      "config": "uniform_256",
+      "miou": 0.4821390787760416,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520832,
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.052298785971223026,
+      "miou_sd": 6.798699777552591e-17,
+      "road_iou_sd": 0.0,
+      "road_f1_sd": 0.0,
+      "accuracy_sd": 1.3597399555105182e-16,
+      "labeled_fraction_sd": 0.0,
+      "road_fraction_labeled_sd": 0.00038016381684095836
+    },
+    {
+      "config": "balanced_32",
+      "miou": 0.40812718142824006,
+      "road_iou": 0.08567308463019672,
+      "road_f1": 0.15772817273006903,
+      "accuracy": 0.7371643066406249,
+      "labeled_fraction": 0.001953125,
+      "road_fraction_labeled": 0.49977517985611514,
+      "miou_sd": 0.022231408686694498,
+      "road_iou_sd": 0.009648930212332494,
+      "road_f1_sd": 0.016313432420573714,
+      "accuracy_sd": 0.034090787047671864,
+      "labeled_fraction_sd": 0.0,
+      "road_fraction_labeled_sd": 6.798699777552591e-17
+    },
+    {
+      "config": "balanced_256",
+      "miou": 0.4702937964210849,
+      "road_iou": 0.12424442408700631,
+      "road_f1": 0.2209436231594998,
+      "accuracy": 0.820989990234375,
+      "labeled_fraction": 0.015625,
+      "road_fraction_labeled": 0.4925247302158273,
+      "miou_sd": 0.011431746241584006,
+      "road_iou_sd": 0.009466540450634879,
+      "road_f1_sd": 0.014928210247841392,
+      "accuracy_sd": 0.013369358829723522,
+      "labeled_fraction_sd": 0.0,
+      "road_fraction_labeled_sd": 0.0
+    },
+    {
+      "config": "dense_ce",
+      "miou": 0.4821390787760416,
+      "road_iou": 0.0,
+      "road_f1": 0.0,
+      "accuracy": 0.9642781575520832,
+      "labeled_fraction": 1.0,
+      "road_fraction_labeled": 0.05313395767760792,
+      "miou_sd": 6.798699777552591e-17,
+      "road_iou_sd": 0.0,
+      "road_f1_sd": 0.0,
+      "accuracy_sd": 1.3597399555105182e-16,
+      "labeled_fraction_sd": 0.0,
+      "road_fraction_labeled_sd": 0.0
+    }
+  ]
+}
